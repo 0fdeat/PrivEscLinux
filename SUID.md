@@ -271,7 +271,7 @@ Si ça reste opaque : radare2/Ghidra (`r2 -A`, `afl`, `pdf @ main`).
 
 ---
 
-## 9. Cas réels / plateformes
+## 9. Cas réel / plateformes
 
 | Machine / Room | Pattern |
 |---|---|
@@ -282,19 +282,7 @@ Si ça reste opaque : radare2/Ghidra (`r2 -A`, `afl`, `pdf @ main`).
 
 ---
 
-## 10. Outils utiles
-
-| Outil | Usage |
-|---|---|
-| `find / -perm -4000` | énumération de base |
-| `linpeas.sh` | met en évidence les SUID suspects |
-| `strings` / `ltrace` / `strace` | comprendre un binaire custom |
-| `ldd` / `readelf` | repérer `.so` et RPATH |
-| `GTFOBins` | payload exact du binaire connu |
-
----
-
-## 11. Erreurs fréquentes (anti-patterns)
+## 10. Erreurs fréquentes
 
 - Oublier `-p` sur `bash`/`sh` → l'euid root est droppé.
 - Ne tester que les SUID "standards" et ignorer les binaires custom.
@@ -305,7 +293,7 @@ Si ça reste opaque : radare2/Ghidra (`r2 -A`, `afl`, `pdf @ main`).
 
 ---
 
-## 12. Checklist
+## 11. Checklist
 
 ```text
 [ ] find / -perm -4000 -type f -exec ls -la {} \; 2>/dev/null
