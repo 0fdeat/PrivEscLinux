@@ -99,9 +99,3 @@ See [`Tools.md`](./Tools.md) for full usage.
 - PEASS-ng: https://github.com/peass-ng/PEASS-ng
 - pspy: https://github.com/DominicBreuker/pspy
 - Exploit-DB: https://www.exploit-db.com/
-
----
-
-## Disclaimer
-
-This project is for educational and defensive security purposes. The author/contributors are not responsible for misuse. Test only with authorization.
